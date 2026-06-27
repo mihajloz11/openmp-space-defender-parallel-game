@@ -1,0 +1,7 @@
+space_defender
+space_defender.exe
+*.o
+*.obj
+*.log
+
+.idea/
